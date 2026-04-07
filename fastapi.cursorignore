@@ -1,0 +1,80 @@
+# ============================================
+# FastAPI .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers FastAPI projects (Pydantic, SQLAlchemy, Alembic, async services).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Python ecosystem auth
+.pypirc
+.netrc
+
+# -------------------------------------------
+# Virtual environments
+# -------------------------------------------
+.venv/
+venv/
+
+# -------------------------------------------
+# Byte-compiled files
+# -------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+
+# -------------------------------------------
+# Build and packaging
+# -------------------------------------------
+*.egg-info/
+
+# -------------------------------------------
+# Tool caches
+# -------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# -------------------------------------------
+# Generated API clients
+# -------------------------------------------
+# OpenAPI-generated client code is machine-produced.
+**/openapi_client/
+
+# -------------------------------------------
+# Alembic migrations
+# -------------------------------------------
+# Uncomment if migration history is large and not actively edited:
+# **/alembic/versions/
+
+# -------------------------------------------
+# Uploads and temp storage
+# -------------------------------------------
+uploads/
+
+# -------------------------------------------
+# Jupyter
+# -------------------------------------------
+.ipynb_checkpoints/
+
+# -------------------------------------------
+# Optional: Lock files
+# -------------------------------------------
+# Uncomment if the lock file is large:
+# poetry.lock
+# Pipfile.lock
+# uv.lock

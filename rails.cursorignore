@@ -1,0 +1,84 @@
+# ============================================
+# Ruby on Rails .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Rails projects (API-only, full-stack, Hotwire, Webpacker).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Rails encrypted credentials and secrets
+**/config/master.key
+**/config/credentials.yml.enc
+**/config/credentials/
+**/config/secrets.yml
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+# Vendored gems; reproducible from Gemfile.
+vendor/bundle/
+vendor/cache/
+
+# -------------------------------------------
+# Logs and temp
+# -------------------------------------------
+# Runtime logs and temporary files with high churn.
+log/
+tmp/
+
+# -------------------------------------------
+# Asset pipeline / Webpacker / Propshaft
+# -------------------------------------------
+# Compiled and fingerprinted assets served by the web server.
+public/assets/
+public/packs/
+public/vite/
+
+# -------------------------------------------
+# Storage
+# -------------------------------------------
+# Active Storage uploads and disk service blobs.
+storage/
+
+# -------------------------------------------
+# Coverage
+# -------------------------------------------
+coverage/
+
+# -------------------------------------------
+# Spring preloader
+# -------------------------------------------
+.spring/
+
+# -------------------------------------------
+# Node dependencies (if using Webpacker/jsbundling)
+# -------------------------------------------
+node_modules/
+
+# -------------------------------------------
+# Optional: Database schema and migrations
+# -------------------------------------------
+# Uncomment if not actively reviewing schema or migration history:
+# db/schema.rb
+# db/structure.sql
+# db/migrate/
+
+# -------------------------------------------
+# Optional: Lock file
+# -------------------------------------------
+# Uncomment if the lock file is large:
+# Gemfile.lock

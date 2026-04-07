@@ -1,0 +1,59 @@
+# ============================================
+# JavaScript .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers vanilla JS, bundler-based, and Node.js projects.
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Node ecosystem auth
+.npmrc
+.yarnrc
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+# Full dependency trees that overwhelm project context.
+node_modules/
+bower_components/
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Bundled and minified files are not human-authored source code.
+*.min.js
+*.min.css
+*.bundle.js
+*.chunk.js
+*.js.map
+
+# -------------------------------------------
+# Caches
+# -------------------------------------------
+# Build tool and linter caches regenerated on demand.
+.eslintcache
+.prettiercache
+.parcel-cache/
+.cache/
+
+# -------------------------------------------
+# Package manager lock files
+# -------------------------------------------
+# Uncomment if lock files are bloating your context:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

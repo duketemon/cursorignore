@@ -1,0 +1,67 @@
+# ============================================
+# Angular .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Angular projects (Angular CLI, Nx workspaces).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Node ecosystem auth
+.npmrc
+.yarnrc
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+node_modules/
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+dist/
+
+# -------------------------------------------
+# Angular cache
+# -------------------------------------------
+# Persistent build cache from Angular CLI.
+.angular/
+
+# -------------------------------------------
+# Caches
+# -------------------------------------------
+.eslintcache
+
+# -------------------------------------------
+# Coverage
+# -------------------------------------------
+coverage/
+
+# -------------------------------------------
+# E2E artifacts
+# -------------------------------------------
+# Screenshots, videos, and reports from Cypress/Playwright.
+e2e/reports/
+e2e/screenshots/
+e2e/videos/
+
+# -------------------------------------------
+# Package manager lock files
+# -------------------------------------------
+# Uncomment if lock files are bloating your context:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

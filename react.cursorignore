@@ -1,0 +1,71 @@
+# ============================================
+# React .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers React projects (CRA, Vite, custom setups).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Node ecosystem auth
+.npmrc
+.yarnrc
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+# Thousands of third-party modules that drown out project code.
+node_modules/
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Bundled production files are not human-authored source.
+build/
+dist/
+
+# -------------------------------------------
+# Caches
+# -------------------------------------------
+# Linter and build caches regenerated on demand.
+.eslintcache
+.cache/
+
+# -------------------------------------------
+# Storybook
+# -------------------------------------------
+# Static Storybook build output.
+storybook-static/
+
+# -------------------------------------------
+# Coverage
+# -------------------------------------------
+coverage/
+
+# -------------------------------------------
+# Package manager lock files
+# -------------------------------------------
+# Uncomment if lock files are bloating your context:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# -------------------------------------------
+# Optional: Test snapshots
+# -------------------------------------------
+# Generated snapshots can be bulky; keep if you need AI help updating them.
+# Uncomment to exclude:
+# **/__snapshots__/

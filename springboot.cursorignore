@@ -1,0 +1,82 @@
+# ============================================
+# Spring Boot .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Spring Boot projects (Maven, Gradle, REST APIs, microservices).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Spring profile overrides that often contain DB passwords and API keys
+**/application-secret.*
+**/application-local.*
+**/bootstrap-secret.*
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Compiled bytecode and packaged fat JARs.
+target/
+build/
+*.class
+*.jar
+*.war
+
+# -------------------------------------------
+# Gradle
+# -------------------------------------------
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# -------------------------------------------
+# Maven
+# -------------------------------------------
+.mvn/wrapper/maven-wrapper.jar
+
+# -------------------------------------------
+# IDE
+# -------------------------------------------
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+.factorypath
+
+# -------------------------------------------
+# Generated sources
+# -------------------------------------------
+# Annotation processor output (MapStruct, Lombok, QueryDSL).
+**/generated-sources/
+**/generated-test-sources/
+
+# -------------------------------------------
+# Spring-specific
+# -------------------------------------------
+
+# DevTools restart trigger files
+.spring/
+
+# Embedded H2 database files
+*.mv.db
+*.trace.db
+
+# -------------------------------------------
+# Flyway / Liquibase migrations
+# -------------------------------------------
+# Uncomment if migration history is large:
+# **/db/migration/
+# **/db/changelog/

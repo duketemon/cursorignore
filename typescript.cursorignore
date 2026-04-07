@@ -1,0 +1,62 @@
+# ============================================
+# TypeScript .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers TypeScript projects (vanilla, monorepos, libraries).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Node ecosystem auth
+.npmrc
+.yarnrc
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+# Thousands of third-party modules that drown out project code.
+node_modules/
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Compiled JS, source maps, and declaration maps are derived from source TS.
+*.tsbuildinfo
+*.js.map
+*.d.ts.map
+
+# -------------------------------------------
+# Caches
+# -------------------------------------------
+# Toolchain caches regenerated on every build.
+.turbo/
+.eslintcache
+.prettiercache
+
+# -------------------------------------------
+# Package manager lock files
+# -------------------------------------------
+# Huge files that change frequently; rarely useful for AI reasoning.
+# Uncomment if lock files are bloating your context:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# -------------------------------------------
+# Optional: Monorepo noise
+# -------------------------------------------
+# Uncomment to scope AI to specific packages in a monorepo:
+# packages/legacy-*/

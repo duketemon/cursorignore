@@ -1,0 +1,78 @@
+# ============================================
+# Python .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Python projects (scripts, libraries, web backends, data science).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Python ecosystem auth
+.pypirc
+.netrc
+
+# -------------------------------------------
+# Virtual environments
+# -------------------------------------------
+# Full copies of the Python runtime and all installed packages.
+.venv/
+venv/
+env/
+.conda/
+.pyenv/
+
+# -------------------------------------------
+# Byte-compiled files
+# -------------------------------------------
+# Auto-generated on every import; never hand-edited.
+__pycache__/
+*.pyc
+*.pyo
+
+# -------------------------------------------
+# Build and packaging
+# -------------------------------------------
+# Packaging artifacts produced by setuptools, wheel, and flit.
+*.egg-info/
+*.egg
+*.whl
+sdist/
+wheels/
+
+# -------------------------------------------
+# Tool caches
+# -------------------------------------------
+# Regenerated on demand by test, type-check, and lint tools.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+htmlcov/
+
+# -------------------------------------------
+# Jupyter
+# -------------------------------------------
+# Checkpoint files duplicate notebook content.
+.ipynb_checkpoints/
+
+# -------------------------------------------
+# Optional: Lock files
+# -------------------------------------------
+# Uncomment if the lock file is large and noisy:
+# poetry.lock
+# Pipfile.lock
+# uv.lock

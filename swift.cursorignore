@@ -1,0 +1,77 @@
+# ============================================
+# Swift / iOS / Xcode .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Swift projects (iOS, macOS, watchOS, tvOS, SPM libraries).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Firebase / Google Services credentials
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+
+# -------------------------------------------
+# Xcode build artifacts
+# -------------------------------------------
+# Derived data contains all intermediate and final build products.
+DerivedData/
+build/
+
+# -------------------------------------------
+# Xcode user data
+# -------------------------------------------
+# Per-user IDE state (breakpoints, schemes, window positions).
+xcuserdata/
+*.xcuserdata/
+
+# -------------------------------------------
+# CocoaPods
+# -------------------------------------------
+# Full source of every pod dependency.
+Pods/
+
+# -------------------------------------------
+# Carthage
+# -------------------------------------------
+Carthage/Build/
+Carthage/Checkouts/
+
+# -------------------------------------------
+# Swift Package Manager
+# -------------------------------------------
+.build/
+.swiftpm/
+
+# -------------------------------------------
+# Code signing
+# -------------------------------------------
+# Provisioning profiles contain team/device metadata.
+*.mobileprovision
+*.provisionprofile
+
+# -------------------------------------------
+# Playground data
+# -------------------------------------------
+timeline.xctimeline
+playground.xcworkspace/
+
+# -------------------------------------------
+# Optional: Interface Builder
+# -------------------------------------------
+# Storyboard/XIB files are large XML; uncomment if not actively editing UI:
+# *.storyboard
+# *.xib

@@ -1,0 +1,145 @@
+# ============================================
+# Generic .cursorignore — Universal Baseline
+# ============================================
+# Safe defaults for any project. Copy this file to your project root,
+# rename to .cursorignore, and append a stack-specific template.
+#
+# Syntax: same as .gitignore
+# Docs:   https://docs.cursor.com/context/ignore-files
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from being sent to LLM providers.
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+
+# Package registry auth
+.npmrc
+.pypirc
+.netrc
+.yarnrc
+**/.gem/credentials
+
+# Cloud provider credentials and service accounts
+**/service-account*.json
+**/credentials.json
+**/*-credentials.json
+**/gcp-key*.json
+**/*-secret*.json
+**/*_secret*.json
+
+# SSH keys
+.ssh/
+*_rsa
+*_ed25519
+*_ecdsa
+*.pub
+
+# Infrastructure and ops secrets
+*.tfvars
+*.auto.tfvars
+terraform.tfstate
+terraform.tfstate.*
+.htpasswd
+*.gpg
+*.asc
+docker-compose.override.yml
+
+# AWS credentials (when mistakenly placed in-repo)
+**/.aws/credentials
+**/.aws/config
+
+# Firebase and mobile platform credentials
+google-services.json
+GoogleService-Info.plist
+**/firebase-adminsdk*.json
+
+# Ansible vault files (uncomment if using Ansible; may need negation for non-secret vault-named files)
+# *vault*.yml
+# *vault*.yaml
+
+# -------------------------------------------
+# Build outputs and caches
+# -------------------------------------------
+# Derived artifacts that add bulk without aiding AI reasoning.
+
+dist/
+build/
+out/
+coverage/
+.cache/
+
+# -------------------------------------------
+# Logs and temporary files
+# -------------------------------------------
+# High-churn noise with no implementation value.
+
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+tmp/
+temp/
+
+# -------------------------------------------
+# Generated code
+# -------------------------------------------
+# Machine-generated files are not the source of truth for reasoning.
+
+**/generated/
+
+# -------------------------------------------
+# OS and editor artifacts
+# -------------------------------------------
+# Platform metadata irrelevant to code understanding.
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+
+# -------------------------------------------
+# Large media and binary assets
+# -------------------------------------------
+# Binary blobs waste tokens and cannot be meaningfully parsed by LLMs.
+
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.iso
+*.dmg
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.sqlite
+*.sqlite3
+*.db

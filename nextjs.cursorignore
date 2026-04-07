@@ -1,0 +1,64 @@
+# ============================================
+# Next.js .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Next.js projects (App Router, Pages Router, static export).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Node ecosystem auth
+.npmrc
+.yarnrc
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+node_modules/
+
+# -------------------------------------------
+# Next.js build output
+# -------------------------------------------
+# Server/client bundles, static exports, and trace files.
+.next/
+out/
+
+# -------------------------------------------
+# Caches
+# -------------------------------------------
+# Turbopack, SWC, and linter caches regenerated on build.
+.turbo/
+.eslintcache
+.swc/
+
+# -------------------------------------------
+# Vercel
+# -------------------------------------------
+# Deployment metadata from the Vercel CLI.
+.vercel/
+
+# -------------------------------------------
+# Coverage
+# -------------------------------------------
+coverage/
+
+# -------------------------------------------
+# Package manager lock files
+# -------------------------------------------
+# Uncomment if lock files are bloating your context:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

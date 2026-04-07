@@ -1,0 +1,56 @@
+# ============================================
+# Go .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Go projects (modules, CLI tools, services).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# -------------------------------------------
+# Vendored dependencies
+# -------------------------------------------
+# Full copies of module source; go.sum is the source of truth.
+vendor/
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Compiled binaries (Go produces static binaries, often without extension).
+*.exe
+*.exe~
+*.test
+
+# -------------------------------------------
+# Coverage
+# -------------------------------------------
+*.out
+coverage.html
+
+# -------------------------------------------
+# Generated code
+# -------------------------------------------
+# Protobuf, gRPC, and stringer output are machine-generated.
+*.pb.go
+*_grpc.pb.go
+*_string.go
+
+# -------------------------------------------
+# Optional: Mock files
+# -------------------------------------------
+# Generated mocks from mockgen/mockery; uncomment if not reviewing them:
+# mocks/
+# **/mock_*.go

@@ -1,0 +1,35 @@
+# ============================================
+# Rust .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Rust projects (Cargo workspaces, libraries, binaries).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Debug/release artifacts, incremental compilation cache, and deps.
+# This single directory can contain gigabytes of compiled code.
+target/
+
+# -------------------------------------------
+# Optional: Cargo.lock
+# -------------------------------------------
+# Tracked for binaries, not for libraries.
+# Uncomment if the lock file is large and noisy:
+# Cargo.lock

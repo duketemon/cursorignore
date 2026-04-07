@@ -1,0 +1,87 @@
+# ============================================
+# Flutter / Dart .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Flutter projects (mobile, web, desktop, packages).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Android signing config and Firebase credentials
+**/key.properties
+**/google-services.json
+**/GoogleService-Info.plist
+
+# -------------------------------------------
+# Dart tooling
+# -------------------------------------------
+# Package resolution cache and analysis data.
+.dart_tool/
+.pub-cache/
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+build/
+
+# -------------------------------------------
+# Platform build directories
+# -------------------------------------------
+# Native platform builds are generated scaffolding, not hand-authored Dart.
+android/.gradle/
+android/app/build/
+android/build/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+linux/flutter/ephemeral/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# -------------------------------------------
+# Generated files
+# -------------------------------------------
+# Dart codegen output (build_runner, freezed, json_serializable, etc.).
+# These are machine-produced from annotated source files.
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.config.dart
+
+# Generated plugin registrants
+lib/generated_plugin_registrant.dart
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# -------------------------------------------
+# Coverage
+# -------------------------------------------
+coverage/
+
+# -------------------------------------------
+# Optional: Lock file
+# -------------------------------------------
+# Uncomment if the lock file is large:
+# pubspec.lock
+
+# -------------------------------------------
+# Optional: Fastlane
+# -------------------------------------------
+# Uncomment if using Fastlane for deployment:
+# */fastlane/report.xml
+# */fastlane/Preview.html
+# */fastlane/screenshots/

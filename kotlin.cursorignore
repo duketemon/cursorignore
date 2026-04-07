@@ -1,0 +1,66 @@
+# ============================================
+# Kotlin .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Kotlin projects (JVM, Android, Multiplatform).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Android signing and Firebase credentials
+key.properties
+google-services.json
+**/google-services.json
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Compiled bytecode and packaged archives.
+build/
+*.class
+*.jar
+*.war
+
+# -------------------------------------------
+# Gradle
+# -------------------------------------------
+# Build cache and wrapper binary.
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+local.properties
+
+# -------------------------------------------
+# IDE
+# -------------------------------------------
+# Per-user IDE metadata not relevant to AI reasoning.
+*.iml
+.idea/
+
+# -------------------------------------------
+# Kotlin-specific
+# -------------------------------------------
+# Incremental compilation data.
+.kotlin/
+
+# -------------------------------------------
+# Optional: Android
+# -------------------------------------------
+# Uncomment for Kotlin Android projects:
+# *.apk
+# *.aab
+# *.dex
+# app/build/
+# .cxx/

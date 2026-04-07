@@ -1,0 +1,87 @@
+# ============================================
+# Laravel .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Laravel projects (Blade, Livewire, Inertia, Sail).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Composer auth tokens
+auth.json
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+# Composer-managed packages; reproducible from composer.json.
+vendor/
+
+# -------------------------------------------
+# Storage
+# -------------------------------------------
+# Cached views, sessions, and logs managed by the framework.
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+storage/logs/
+
+# -------------------------------------------
+# Bootstrap cache
+# -------------------------------------------
+bootstrap/cache/
+
+# -------------------------------------------
+# Public build output
+# -------------------------------------------
+# Compiled frontend assets served by the web server.
+public/build/
+public/hot
+public/storage
+
+# Uncomment if css/js dirs contain only compiled output (not hand-maintained assets):
+# public/css/
+# public/js/
+
+# -------------------------------------------
+# IDE helpers
+# -------------------------------------------
+# Auto-generated for static analysis, not source code.
+_ide_helper*.php
+.phpstorm.meta.php
+
+# -------------------------------------------
+# Caches
+# -------------------------------------------
+.phpunit.cache/
+
+# -------------------------------------------
+# Database
+# -------------------------------------------
+# SQLite dev databases.
+database/*.sqlite
+
+# -------------------------------------------
+# Node dependencies (if using Mix/Vite)
+# -------------------------------------------
+node_modules/
+
+# -------------------------------------------
+# Optional: Lock files
+# -------------------------------------------
+# Uncomment if lock files are large:
+# composer.lock
+# package-lock.json
+# yarn.lock

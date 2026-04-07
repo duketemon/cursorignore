@@ -1,0 +1,51 @@
+# ============================================
+# PHP .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers PHP projects (vanilla, Composer-based).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Composer auth tokens
+auth.json
+
+# -------------------------------------------
+# Dependencies
+# -------------------------------------------
+# Composer-managed packages; reproducible from composer.json.
+vendor/
+
+# -------------------------------------------
+# Caches
+# -------------------------------------------
+# Test and linter caches regenerated on demand.
+.phpunit.cache/
+.php-cs-fixer.cache
+.php_cs.cache
+
+# -------------------------------------------
+# IDE helpers
+# -------------------------------------------
+# Auto-generated IDE helper files for static analysis.
+_ide_helper*.php
+.phpstorm.meta.php
+
+# -------------------------------------------
+# Optional: Lock file
+# -------------------------------------------
+# Uncomment if the lock file is large:
+# composer.lock

@@ -1,0 +1,70 @@
+# ============================================
+# C# / .NET .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers .NET projects (ASP.NET, WPF, MAUI, console apps).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# User secrets are stored outside the project by default,
+# but local dev overrides sometimes appear in-repo.
+**/secrets.json
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Compiled binaries and intermediate object files.
+[Bb]in/
+[Oo]bj/
+
+# -------------------------------------------
+# IDE and tooling
+# -------------------------------------------
+# Visual Studio per-user state and caches.
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# -------------------------------------------
+# NuGet packages
+# -------------------------------------------
+# Restored packages; reproducible from project refs.
+packages/
+
+# -------------------------------------------
+# Test results
+# -------------------------------------------
+TestResults/
+
+# -------------------------------------------
+# Publish output
+# -------------------------------------------
+publish/
+
+# -------------------------------------------
+# Generated files
+# -------------------------------------------
+**/GeneratedFiles/
+
+# -------------------------------------------
+# Optional: WinForms / WPF designer files
+# -------------------------------------------
+# Machine-managed UI code; uncomment if not editing UI:
+# *.designer.cs
+# *.Designer.cs

@@ -1,0 +1,69 @@
+# ============================================
+# Java .cursorignore
+# ============================================
+# Self-contained template — includes credential protection.
+# For additional coverage (SSH keys, cloud creds, binaries), also use generic.cursorignore.
+# Covers Java projects (Maven, Gradle, standalone).
+
+# -------------------------------------------
+# Secrets and credentials
+# -------------------------------------------
+# Prevent API keys, tokens, and certificates from reaching LLM providers.
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# -------------------------------------------
+# Build outputs
+# -------------------------------------------
+# Compiled bytecode and packaged archives are derived from source.
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# -------------------------------------------
+# Gradle
+# -------------------------------------------
+# Build cache and wrapper binary.
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# -------------------------------------------
+# Maven
+# -------------------------------------------
+# Wrapper binary.
+.mvn/wrapper/maven-wrapper.jar
+
+# -------------------------------------------
+# IDE project files
+# -------------------------------------------
+# Per-user IDE metadata not relevant to AI reasoning.
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+.factorypath
+
+# -------------------------------------------
+# Generated sources
+# -------------------------------------------
+# Output of annotation processors and code generators.
+**/generated-sources/
+**/generated-test-sources/
+
+# -------------------------------------------
+# Optional: Local dependency cache
+# -------------------------------------------
+# Uncomment in offline or vendored setups:
+# .m2/
